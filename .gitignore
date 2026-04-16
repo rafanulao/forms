@@ -1,0 +1,40 @@
+# --- Python Basics ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+bin/
+lib/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Django Specific ---
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+staticfiles/
+media/
+
+# --- Environment Secrets ---
+.env
+.venv
+secrets.json
+
+# --- Log Files ---
+*.log
+
+# --- System & IDEs ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
